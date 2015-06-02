@@ -21,11 +21,11 @@ Ender's custom client saves map tiles (100x100) in **"UserHome/Salem/map"**. It 
 
 Import session(s)
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenImport.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenImport.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenImport.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenImport.jpg)
 
 Now the sessions list is filled.
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenSession.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenSession.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenSession.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenSession.jpg)
 
 You can zoom in/out with mouse wheel or track bar in the top-left corner.
 
@@ -33,24 +33,24 @@ You can drag the map with left button.
 
 To merge two or more session with any common tile you should select this tile on the each session image by **Control+Left mouse button**
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenMergeSource1.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenMergeSource1.jpg)
-![http://salem-map-tool.googlecode.com/svn/wiki/screenMergeSource2.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenMergeSource2.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeSource1.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeSource1.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeSource2.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeSource2.jpg)
 
 Then select those sessions in the list and choose **"Merge"** in the menu
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenMergeMenu.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenMergeMenu.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeMenu.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeMenu.jpg)
 
 New session will be created
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenMergeResult.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenMergeResult.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeResult.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenMergeResult.jpg)
 
 You can remove session(s) from the list
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenRemoveMenu.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenRemoveMenu.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenRemoveMenu.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenRemoveMenu.jpg)
 
 It's important to save merge result, so you can load it in the future and use for further merges.
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenExport.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenExport.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenExport.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenExport.jpg)
 
 When exporting, the tool saves whole image as well as all tiles, so you can import merged session like original one. Also you can use it together with Google API scripts.
 
@@ -62,15 +62,15 @@ If none selected, the top-left one.
 
 You can select an area with **Shift+Left mouse button**
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenSelectArea.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenSelectArea.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenSelectArea.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenSelectArea.jpg)
 
 To make new session from selected area choose **"Crop"** in the menu
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenCrop.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenCrop.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenCrop.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenCrop.jpg)
 
 To make new session from current one without selected area choose **"Cut"** in the menu
 
-![http://salem-map-tool.googlecode.com/svn/wiki/screenCut.jpg](http://salem-map-tool.googlecode.com/svn/wiki/screenCut.jpg)
+![https://github.com/dymm2000/salem-map-tool/blob/wiki/screenCut.jpg](https://github.com/dymm2000/salem-map-tool/blob/wiki/screenCut.jpg)
 
 
 # Configuration #
